@@ -42,7 +42,7 @@ TravelEase is a Python-based application designed to help travel agencies manage
 
 ## How to Run
 1. Download or clone this repository.
-2. Open `hopefully_final.py` using Python IDLE.
+2. Open `TravelEase_Management` using Python IDLE.
 3. Press F5 to run the program.
 4. Follow the menu options displayed.
 
