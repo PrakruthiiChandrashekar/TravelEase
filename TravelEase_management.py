@@ -421,6 +421,7 @@ def frequent_customers(customers, bookings):
     found = False
 
     for customer_id, count in customer_count.items():
+       
         if count >= 2:
             for customer in customers:
                 if customer["id"] == customer_id:
